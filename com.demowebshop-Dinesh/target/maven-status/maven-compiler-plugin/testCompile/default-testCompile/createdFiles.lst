@@ -1,0 +1,3 @@
+com\DemoWebShop_TestScripts\TC_002_VerifyUserIsAbleToDeleteAddressOrNot_Test.class
+com\DemoWebShop_TestScripts\TC_001_UserIsAbleToAddAddressOrNot_Test.class
+com\DemoWebShop_TestScripts\TC_003_VerifyUserIsAbleToPlaceOrderOrNot_Test.class
