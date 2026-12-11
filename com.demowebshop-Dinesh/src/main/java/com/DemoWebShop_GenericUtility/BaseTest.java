@@ -53,11 +53,11 @@ public class BaseTest {
 	@BeforeClass
 	public void beforeclass() throws IOException {
 		System.out.println("Before Class");
-		String browser=fileut.readDataFromPropertyFile("browsername");
-		String url=fileut.readDataFromPropertyFile("url");
+		//String browser=fileut.readDataFromPropertyFile("browsername");
+		//String url=fileut.readDataFromPropertyFile("url");
 		
-		//String browser=System.getProperty("browsername");
-		//String url=System.getProperty("url");
+		String browser=System.getProperty("browsername");
+		String url=System.getProperty("url");
 		
 		if (browser.equalsIgnoreCase("chrome")) {
 			System.out.println("chrome browser");
