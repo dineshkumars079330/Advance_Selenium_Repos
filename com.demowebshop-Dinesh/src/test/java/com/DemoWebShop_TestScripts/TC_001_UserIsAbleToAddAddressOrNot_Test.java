@@ -13,6 +13,8 @@ public class TC_001_UserIsAbleToAddAddressOrNot_Test extends BaseTest {
 	
 	@Test
 	public void addaddress() throws EncryptedDocumentException, IOException, InterruptedException {
+		
+		System.out.println("Add address script running");
 		webdriverutil.JavaScriptClick(driver,homepage.getAddresseslink());
 		
 		Addresses_page addresses=new Addresses_page(driver);
